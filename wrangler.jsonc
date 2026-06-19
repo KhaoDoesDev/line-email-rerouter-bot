@@ -1,6 +1,6 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "school-email",
+	"name": "line-email",
 	"main": "src/index.ts",
 	"compatibility_date": "2026-06-19",
 	"observability": {
@@ -11,7 +11,7 @@
 		"nodejs_compat"
 	],
 	"vars": {
-		"BASE_URL": "https://school-email.khao.worker.dev"
+		"BASE_URL": "https://line-email.khao.worker.dev"
 	},
 	"secrets": {
 		"required": [

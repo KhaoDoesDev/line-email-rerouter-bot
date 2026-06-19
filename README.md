@@ -15,8 +15,8 @@ You need a Cloudflare account, a LINE OA with Messaging API turned on, a channel
 Clone the repository and install deps:
 
 ```bash
-git clone https://github.com/KhaoDoesDev/school-email-rerouter-bot
-cd school-email-rerouter-bot
+git clone https://github.com/KhaoDoesDev/line-email-rerouter-bot
+cd line-email-rerouter-bot
 bun install
 ```
 

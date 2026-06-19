@@ -10,7 +10,7 @@ export default {
 			return handleAttachmentRequest(req, url, env.EMAIL_ATTACHMENTS);
 		}
 
-		return new Response("school-email-rerouter-bot is running");
+		return new Response("line-email-rerouter-bot is running");
 	},
 	async email(message, env) {
 		const domain = message.from.split("@").pop()?.toLowerCase();
