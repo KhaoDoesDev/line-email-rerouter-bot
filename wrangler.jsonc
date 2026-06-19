@@ -1,0 +1,29 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "school-email",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-06-19",
+	"observability": {
+		"enabled": true
+	},
+	"upload_source_maps": true,
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"vars": {
+		"BASE_URL": "https://school-email.khao.worker.dev"
+	},
+	"secrets": {
+		"required": [
+			"LINE_CHANNEL_ACCESS_TOKEN",
+			"LINE_USER_ID",
+			"ALLOWED_DOMAINS"
+		],
+	},
+	"r2_buckets": [
+		{
+			"binding": "EMAIL_ATTACHMENTS",
+			"bucket_name": "school-email-attachments"
+		}
+	],
+}
