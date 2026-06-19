@@ -26,12 +26,6 @@ Log in to Cloudflare:
 bunx wrangler login
 ```
 
-Create the R2 bucket used to put all the attachments in:
-
-```bash
-bunx wrangler r2 bucket create school-email-attachments
-```
-
 Copy `.env.example` to `.env` and fill it in:
 
 ```bash
@@ -42,7 +36,7 @@ Use a user id to message one account, or a group id if you invited the bot to a 
 
 ### Deploy
 
-After the `wrangler.jsonc` has your KV namespace id and secrets are set:
+After your secrets are set, run:
 
 ```bash
 bun run deploy --secrets-file .env
