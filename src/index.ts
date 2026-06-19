@@ -21,6 +21,8 @@ export default {
 			return;
 		}
 
+		if (env.FORWARD) await message.forward(env.FORWARD);
+
 		const parsedEmail = await PostalMime.parse(message.raw, {
 			attachmentEncoding: "arraybuffer",
 		});

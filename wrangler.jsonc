@@ -17,7 +17,8 @@
 		"required": [
 			"LINE_CHANNEL_ACCESS_TOKEN",
 			"LINE_USER_ID",
-			"ALLOWED_DOMAINS"
+			"ALLOWED_DOMAINS",
+			"FORWARD"
 		],
 	},
 	"r2_buckets": [
